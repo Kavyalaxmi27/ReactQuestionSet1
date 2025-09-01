@@ -1,0 +1,14 @@
+.displaydata {
+  border: 5px solid palegreen;
+  background-color: aquamarine;
+  color: blue;
+}
+
+.list {
+  background-color: black;
+  color: white;
+}
+.list:hover {
+  background-color: white;
+  color: black;
+}
